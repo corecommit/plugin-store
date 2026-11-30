@@ -1,5 +1,12 @@
 [
   {
+    "author": "aomea45",
+    "name": "WelderEx.iy",
+    "description": "WelderEx.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/WelderEx.iy",
+    "message_id": "1576966412294029362"
+  },
+  {
     "author": "ts2021",
     "name": "IY_AI.iy",
     "description": "IY_AI.iy plugin for Infinite Yield",
