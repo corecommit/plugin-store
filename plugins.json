@@ -1,6 +1,13 @@
 [
   {
     "author": "aomea45",
+    "name": "welderex.iy",
+    "description": "welderex.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/welderex.iy",
+    "message_id": "1577312975033737247"
+  },
+  {
+    "author": "aomea45",
     "name": "WelderEx.iy",
     "description": "WelderEx.iy plugin for Infinite Yield",
     "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/WelderEx.iy",
