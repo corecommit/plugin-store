@@ -1,5 +1,12 @@
 [
   {
+    "author": "bao",
+    "name": "ProjectUAI.iy",
+    "description": "ProjectUAI.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/ProjectUAI.iy",
+    "message_id": "1578930329736187964"
+  },
+  {
     "author": "totallyuhhh",
     "name": "IYCoverUp.iy",
     "description": "IYCoverUp.iy plugin for Infinite Yield",
@@ -243,13 +250,6 @@
     "description": "ProximityPrompts.iy plugin for Infinite Yield",
     "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/ProximityPrompts.iy",
     "message_id": "1549050296616095744"
-  },
-  {
-    "author": "David",
-    "name": "ProjectUAI.iy",
-    "description": "ProjectUAI.iy plugin for Infinite Yield",
-    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/ProjectUAI.iy",
-    "message_id": "1546795805388709969"
   },
   {
     "author": "Agent666_0",
