@@ -34,8 +34,8 @@ jobs:
 
       - name: Commit new plugins and updated manifest
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name  "corecommit"
+          git config user.email "corecommit@protonmail.com"
           git add plugins/ plugins.json .last_message_id
           git diff --cached --quiet || git commit -m "chore: add plugins from Discord [skip ci]"
           git push
