@@ -1,5 +1,12 @@
 [
   {
+    "author": "ts2021",
+    "name": "Meter.iy",
+    "description": "Meter.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/Meter.iy",
+    "message_id": "1581010247903084709"
+  },
+  {
     "author": "bao",
     "name": "ProjectUAI.iy",
     "description": "ProjectUAI.iy plugin for Infinite Yield",

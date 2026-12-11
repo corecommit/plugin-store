@@ -1,0 +1,63 @@
+local mText = "cool"
+local mLow = 0
+local mHigh = 100
+
+local Plugin = {
+	["PluginName"] = "Meter",
+	["PluginDescription"] = "Send a percentage meter for players in chat.",
+	["Commands"] = {
+		["metermsg"] = {
+			["ListName"] = "metermsg / mmsg / ratemsg [text]",
+			["Description"] = "Set the meter adjective or phrase",
+			["Aliases"] = {"mmsg", "ratemsg"},
+			["Function"] = function(args, speaker)
+				local cString = getstring(1, args)
+				if cString and cString ~= "" then
+					mText = cString
+					notify("Meter", "Message set to: " .. mText)
+				end
+			end,
+		},
+		["metermin"] = {
+			["ListName"] = "metermin / mmin / ratemin [num]",
+			["Description"] = "Set the lowest meter percentage",
+			["Aliases"] = {"mmin", "ratemin"},
+			["Function"] = function(args, speaker)
+				mLow = math.floor(tonumber(args[1]) or 0)
+				if mLow > mHigh then
+					mLow, mHigh = mHigh, mLow
+				end
+				notify("Meter", "Range set to: " .. mLow .. "% - " .. mHigh .. "%")
+			end,
+		},
+		["metermax"] = {
+			["ListName"] = "metermax / mmax / ratemax [num]",
+			["Description"] = "Set the highest meter percentage",
+			["Aliases"] = {"mmax", "ratemax"},
+			["Function"] = function(args, speaker)
+				mHigh = math.ceil(tonumber(args[1]) or 100)
+				if mHigh < mLow then
+					mLow, mHigh = mHigh, mLow
+				end
+				notify("Meter", "Range set to: " .. mLow .. "% - " .. mHigh .. "%")
+			end,
+		},
+		["meter"] = {
+			["ListName"] = "meter / rate / how / pct [plr] [num] [alt]",
+			["Description"] = "Send a percentage meter in chat",
+			["Aliases"] = {"rate", "how", "pct"},
+			["Function"] = function(args, speaker)
+				local players = getPlayer(args[1] or "random", speaker)
+				local target = players[1] or args[1] or speaker.Name
+				local customNum = tonumber(args[2])
+				local val = customNum and tostring(customNum) or tostring(math.random(mLow, mHigh))
+				local alt = parseBoolean(args[customNum and 3 or 2], false)
+
+				local output = alt and (target .. " " .. mText .. " " .. val .. "%") or (target .. " is " .. val .. "% " .. mText)
+				chatMessage(output)
+			end,
+		},
+	},
+}
+
+return Plugin
