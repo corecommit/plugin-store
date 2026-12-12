@@ -1,5 +1,12 @@
 [
   {
+    "author": "windows",
+    "name": "JoinLink.iy",
+    "description": "JoinLink.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/JoinLink.iy",
+    "message_id": "1581134304283725948"
+  },
+  {
     "author": "ts2021",
     "name": "Meter.iy",
     "description": "Meter.iy plugin for Infinite Yield",
