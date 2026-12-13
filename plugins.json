@@ -1,5 +1,19 @@
 [
   {
+    "author": "ts2021",
+    "name": "Pinnochio.iy",
+    "description": "Pinnochio.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/Pinnochio.iy",
+    "message_id": "1581458188979408919"
+  },
+  {
+    "author": "Tony",
+    "name": "SideConsole.iy",
+    "description": "SideConsole.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/SideConsole.iy",
+    "message_id": "1581440929989001396"
+  },
+  {
     "author": "windows",
     "name": "JoinLink.iy",
     "description": "JoinLink.iy plugin for Infinite Yield",
