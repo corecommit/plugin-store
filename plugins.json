@@ -1,5 +1,12 @@
 [
   {
+    "author": "Tony",
+    "name": "dupetools.iy",
+    "description": "dupetools.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/dupetools.iy",
+    "message_id": "1581705622892712116"
+  },
+  {
     "author": "ts2021",
     "name": "Pinnochio.iy",
     "description": "Pinnochio.iy plugin for Infinite Yield",
