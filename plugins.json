@@ -1,5 +1,12 @@
 [
   {
+    "author": "Agent666_0",
+    "name": "jiggle.iy",
+    "description": "jiggle.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/jiggle.iy",
+    "message_id": "1581962252511350835"
+  },
+  {
     "author": "Tony",
     "name": "dupetools.iy",
     "description": "dupetools.iy plugin for Infinite Yield",
