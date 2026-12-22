@@ -1,5 +1,12 @@
 [
   {
+    "author": "bao (lisan al-gaib)",
+    "name": "iypluginstore.iy",
+    "description": "iypluginstore.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/iypluginstore.iy",
+    "message_id": "1584913402680184943"
+  },
+  {
     "author": "Agent666_0",
     "name": "jiggle.iy",
     "description": "jiggle.iy plugin for Infinite Yield",
