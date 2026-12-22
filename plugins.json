@@ -1,5 +1,12 @@
 [
   {
+    "author": "ts2021",
+    "name": "morph.iy",
+    "description": "morph.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/morph.iy",
+    "message_id": "1584981436924956712"
+  },
+  {
     "author": "bao (lisan al-gaib)",
     "name": "iypluginstore.iy",
     "description": "iypluginstore.iy plugin for Infinite Yield",
