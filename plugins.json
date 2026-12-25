@@ -1,5 +1,19 @@
 [
   {
+    "author": "Agent666_0",
+    "name": "V1.1_TapeMeasure.iy",
+    "description": "V1.1_TapeMeasure.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/V1.1_TapeMeasure.iy",
+    "message_id": "1586073983756013752"
+  },
+  {
+    "author": "Agent666_0",
+    "name": "TapeMeasure.iy",
+    "description": "TapeMeasure.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/TapeMeasure.iy",
+    "message_id": "1586065683526066403"
+  },
+  {
     "author": "ts2021",
     "name": "morph.iy",
     "description": "morph.iy plugin for Infinite Yield",
