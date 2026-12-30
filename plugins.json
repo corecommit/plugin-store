@@ -1,6 +1,13 @@
 [
   {
     "author": "Agent666_0",
+    "name": "SpecialPlayerCasesPlus.iy",
+    "description": "SpecialPlayerCasesPlus.iy plugin for Infinite Yield",
+    "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/SpecialPlayerCasesPlus.iy",
+    "message_id": "1587814655693430916"
+  },
+  {
+    "author": "Agent666_0",
     "name": "V1.1_TapeMeasure.iy",
     "description": "V1.1_TapeMeasure.iy plugin for Infinite Yield",
     "url": "https://raw.githubusercontent.com/corecommit/plugin-store/main/plugins/V1.1_TapeMeasure.iy",
